@@ -1,0 +1,393 @@
+
+set safety off
+set talk off
+set date french
+set key 28 to
+set safety off
+couleur2='w+/b,gr+/b+,b+/b,gr+/b'
+couleur22='w+/g,w+/r,B+/b,gr+/b'
+public fich
+close data
+date=''
+public las,cpt,dtf,nt,date,autr
+public rst
+rst=0
+nfont := getfont()
+STORE "" TO ECR,ECR1
+las=0
+setcolor(couleur2)
+clear
+@ 1,0 to 21,32
+@ 22,0 to 24,79
+@10,33 to 21,79
+@ 0,13 SAY " DEPOUILLEMENT JOURNEE  EN COURS "
+save screen to alp10
+fich='ph5'
+select 5
+use &fich
+index on trans to trs_ph5
+dt_jr=ctod(date)
+select 10
+use ph9
+index on date+str(trans,4,0) to ph9_trs
+copu to wr_ph9 for ctod(date_reg)=dt_jr
+select 1
+use ph1  index ph1_c
+select 6
+use wr_trs
+index on trans to wr_trs1
+select 4
+use cos00 index cos_c
+select 9
+use prp0 index prp_c
+select 7
+use ph02
+zap
+append from ph_tables for codetb='D'
+index on code to ph02
+replace all montant with 0
+select 6
+zap
+select 5
+go top
+date=&fich->date
+do while .not. eof()
+   trs=trans
+   nt=mode_sort
+   if etat='R'
+      nt='RB'
+   endif
+   select 6
+   seek  trs
+   if eof()
+      append blank
+      replace trans with trs
+      replace time with &fich->time
+      replace mode with nt
+   endif
+   select 5
+   skip
+enddo
+select 6
+go top
+select 3
+use ph_user
+autr=.f.
+do while .not. eof()
+   if trim(prg1)='CLT_JRS'  .or. trim(prg1)='MENU'
+       autr=.t.
+   endif
+skip
+enddo
+setcolor(couleur22)
+if autr
+   @ 22,12 say "F1 /Recapitulatif    F10/Consultaion journee clotur‚e"
+else
+   @ 22,32 say "F10/Consultaion journee clotur‚e"
+endif
+
+setcolor(couleur2)
+
+select 5
+go top
+do while .not. eof()
+   trs=trans
+   nt=mode_sort
+   select 6
+   seek trs
+   if .not. eof()
+      replace total with total+&fich->quantite*&fich->prix
+   endif
+   select 7
+   seek nt
+   if .not. eof()
+      replace montant with montant+&fich->quantite*&fich->prix
+   endif
+   select 5
+   skip
+enddo
+select 6
+go top
+public hab[3],rab[3]
+public tab[3],cab[3]
+public cap[2],dab[3]
+tab[1]='trans'
+tab[2]='time'
+tab[3]='Total'
+hab[1]='ORDRE'
+hab[2]='HEURE'
+*rab[3]='MONTANT'
+rab[1]='9999'
+*ab[2]='99 99 '
+rab[3]='9999 999.99'
+dab[1]='!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!'
+dab[2]= '99'
+dab[3]= '9999.99'
+cap[1]='DESIGNATION'
+cap[2]='Qt'
+cab[1]='substr(NOM_COMM,1,25)'
+cab[2]='quantite'
+cab[3]='Prix'
+SET COLOR TO w+/b
+keyboard chr(32)
+setcolor(couleur2)
+*enddo
+*go top
+var=''
+nb=0
+ns=0
+test=0
+select 7
+tot=0
+sum montant to tot
+go top
+declare fab[2]
+fab[1]='libelle'
+fab[2]='MONTANT'
+*ep='ÂÄÄÄÄÄÄÄ'
+ sep='ÂÄ'
+select 6
+do while .t.
+   keyboard(chr(24))
+   *set relation to code into ph1
+   dbedit(2,1,20,30,tab,'c115',rab,hab,sep,0)
+   if lastkey()=27
+     *set color to b/n,b/w
+      clear
+      exit
+   endif
+enddo
+**********
+function c115
+parameters ch,lc
+*et cursor on
+@ 23,1 say space(30)
+dt=space(10)
+ls=0
+l1=row()
+c1=col()
+if mode='RB'
+   @ 23,1 say 'REMBOURSEMENT'
+endif
+if mode='02' .or. mode='07'
+   set relation to mode into ph02
+   aa=trim(ph02->libelle)
+   trs=trans
+   select 5
+   seek trs
+   dt=date
+   select 6
+   set relation to dt+str(trans,4,0) into ph9
+   @ 23,1 say aa+':'+ IF(len(trim(ph9->nom))=0,substr(ph9->reference,1,20),substr(ph9->nom,1,20))
+endif
+@ 11,34 clear to 20,78
+trs=trans
+select 8
+use wr_dep
+zap
+select 5
+seek trs
+l0=11
+do while .not. eof() .and. trans=trs
+   if nature='1'
+      set relation to code into ph1
+   elseif nature='2'
+      set relation to code into cos00
+   elseif nature='3'
+      set relation to code into prp0
+   endif
+   lb=space(28)
+   if nature='1'
+      lb =substr(ph1->nom_comm,1,26)
+   elseif nature='2'
+      lb=substr(cos00->nom_comm,1,26)
+   elseif nature='3'
+      lb=substr(prp0->nom_comm,1,26)
+   endif
+       select 8
+       append blank
+         REPLACE nom_comm with lb
+         replace quantite with &fich->quantite
+         replace prix with (&fich->quantite*&fich->prix)
+         replace etat with &fich->etat
+   select 5
+   skip
+enddo
+select 8
+public tab[2],cab[3],dAB[3]
+ sep='ÂÄÄÄÄÄÄÄÄ'
+cap[1]='DESIGNATION'
+cap[2]='QTTE'
+dab[2]= '9999'
+dab[3]= '9999999.99'
+cab[1]='substr(NOM_COMM,1,25)'
+cab[2]='quantite'
+cab[3]='PRIX'
+go top
+dbedit(11,34,20,78,cab,'allp',dab,cap,sep,'³')
+select 6
+DO CASE
+   case lastkey()=-9
+   save screen to alp12
+   select 2
+   use journee
+   index on ctod(date) to jrns
+   declare jrs[1]
+   set date french
+   jrs[1]='DATE'
+   @ 2,34 to 20,49
+   keyboard chr(18)+chr(3)+chr(3)
+   go bottom
+   dbedit(3,35,19,48,jrs,'fn2',0,0,0,0)
+   if las=27
+      rest screen from alp12
+      keyboard chr(32)
+      select 6
+      return 2
+   elseif las=13
+      dt=date
+   endif
+   rest screen from alp10
+   @ 0,13 SAY " DEPOUILLEMENT JOURNEE DU: "+date
+   fi=substr(dt,1,2)+ltrim(substr(dt,4,2))+ltrim(substr(dt,9,2))
+   fich="JR"+LTRIM(fi)
+   select 5
+   use &fich
+   index on trans to trs_ph5
+   select 7
+   use ph02
+   zap
+   append from ph_tables for codetb='D'
+   index on code to ph02
+   replace all montant with 0
+   select 6
+   zap
+   select 5
+   go top
+   date=&fich->date
+   do while .not. eof()
+      trs=trans
+      nt=mode_sort
+      if etat='R'
+         nt='RB'
+      endif
+      select 6
+      seek  trs
+      if eof()
+         append blank
+         replace trans with trs
+         replace time with &fich->time
+         replace mode with nt
+      endif
+      select 5
+      skip
+   enddo
+   select 6
+   go top
+   select 5
+   go top
+   do while .not. eof()
+      trs=trans
+      nt=mode_sort
+      select 6
+      seek trs
+      if .not. eof()
+         replace total with total+&fich->quantite*&fich->prix
+      endif
+      select 7
+      seek nt
+      if .not. eof()
+         replace montant with montant+&fich->quantite*&fich->prix
+      endif
+      select 5
+      skip
+   enddo
+   select 6
+   go top
+   keyboard chr(32)
+   return 2
+
+   CASE lastkey()=9
+        select 8
+         go top
+         setcolor(couleur2)
+         dbedit(11,34,20,78,cab,'alop',dab,cap,sep,'³')
+         select 6
+   CASE lastkey()=27
+   return 0
+
+   CASE LASTKEY()=28 .and. autr
+   keyboard chr(32)
+   select 7
+   declare fab[2]
+   fab[1]='libelle'
+   fab[2]='MONTANT'
+   @ 3,34 clear to 09,78
+   @ 2,34 to 09,78
+   set filter to montant#0
+   go top
+   dbedit(3,35,08,76,fab,'d1',0,0,0,0)
+   SELECT 6
+   do case
+      case lastkey()=10
+      set filter to
+      keyboard chr(32)
+      case lastkey()=13
+      set filter to mode=nt
+      keyboard chr(32)
+      otherwise
+      set filter to
+   endcase
+   keyboard chr(32)
+   RETURN 2
+   OTHERWISE
+   RETURN 1
+endcase
+function d0
+parameters ch,lc
+set cursor on
+return 0
+function d1
+parameters ch,lc
+do case
+   case lastkey()=13
+   nt=code
+   return 0
+   case lastkey()=10
+   nt=''
+   return 0
+   case lastkey()=27
+   return 0
+endcase
+function fn2
+parameters ch,lc
+las=0
+do case
+   case lastkey()=27
+   las=27
+   return 0
+   case lastkey()=13
+   las=13
+   return 0
+   otherwise
+   return 1
+endcase
+function alop
+parameters ch,lc
+do case
+   case lastkey()=27
+        keyboard chr(32)
+        return 0
+   otherwise
+       return 1
+endcase
+function allp
+parameters ch,lc
+do case
+   case lastkey()=27
+        keyboard chr(32)
+        return 0
+   otherwise
+       return 0
+endcase
+

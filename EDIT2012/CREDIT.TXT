@@ -1,0 +1,32 @@
+                                  
+                                                            02/01/2013
+                                                            08:38:31
+          ETAT DES CREDITS NON PAYES AU:02/01/2013          PAGE: 1
+
+.-------------------------------.--------------.
+|      NOM                      | Montant      |
+|-------------------------------+--------------|
+|                               |    - 603.90  |
+|ABD ELKRIM HAFID CPA 29/09/200 |    2 589.51  |
+|AHMED BOUGUANA 05/02/2004 Op:5 |      197.28  |
+|BOUGANNA AHMED 20/01/2004 Op:5 |      942.80  |
+|BOUGUENNA AHMED 22/06/2003 Op: |    6 069.32  |
+|                               |              |
+|CENTRE DES PERS.AGEES          |  130 177.19  |
+|CENTRE MEDICO PEDAGOGIQUE      |   39 978.76  |
+|CNAS                           |    3 081.39  |
+|DONS                           |      124.00  |
+|JAZAR 16/04/2003 Op:92         |      841.30  |
+|                               |              |
+|MECHEHOUD SAID                 |      133.80  |
+|MERZOUGUI MAHMOUD              |       72.03  |
+|MESSAOUDANI 05/11/2003 Op:54   |    2 807.24  |
+|MESSAOUDANI 21/06/2003 Op:68   |    1 538.93  |
+|MESSAOUDANI 22/07/2003 Op:87   |       80.00  |
+|                               |              |
+|MESSAOUDANI HABIBA 23/06/2003  |      147.91  |
+|MESSAOUDANI HABIBA 29/04/2003  |       94.54  |
+|MESSAOUDANI HABIBA 30/07/2003  |    1 137.70  |
+ '-------------------------------'--------------'
+               Total Page:          189 409.80
+               Total Global         189 409.80

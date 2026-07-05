@@ -1,0 +1,43 @@
+            @ 6,2 prompt "   V E N T E          "
+            @ 08,2 prompt " ECHANGES             "
+            @ 10,2 prompt " CONSULTATION VENTE   "
+            @ 12,2 prompt " OUVERTURE/CLOT. JOUR."
+            CASE H=2
+            do affg with 5,16,17
+            @ 6,17 prompt "   M.A.J STOCK MEDEC. "
+            @ 08,17 prompt "  M.A.J STOCK COSM.   "
+            @ 10,17 prompt "  PREPARATION INVENT. "
+            @ 12,17 prompt "  SAISIE INVENTAIRE   "
+            @ 14,17 prompt "  REAJUSTEMENT COSM.  "
+            @ 16,17 prompt "  REAJUSTEMENT MEDIC. "
+            @ 18,17 prompt "  CONSULTATION VENTE  "
+            @ 20,17 prompt "  CONSULTATION ACHAT  "
+            CASE H=3
+            do affg with 5,31,17
+            @ 6,32 prompt "   C A I S S E        "
+            @ 08,32 prompt "  B A N Q U E S       "
+            @ 10,32 prompt "   D E T T E S        "
+            @ 12,33 prompt "VALORISATION STOCKS  "
+            @ 14,32 prompt "DEPOUIL. MARGE ACHAT  "
+            @ 16,32 prompt "DEPOUIL.VENTE MEDICAM."
+            @ 18,32 prompt "DEPOUIL.VENTE COSMET. "
+            @ 20,32 prompt " CONSULTATION CREDIT  "
+            CASE H=4
+            do affg with 5,46,17
+            @ 6,47 prompt " MISE A JOUR TABLES   "
+            @ 08,47 prompt "MISE A JOUR TIERS     "
+            @ 10,47 prompt "DIFINITION DES ACCES  "
+            @ 12,47 prompt "PARAMETRAGE JOURNEES  "
+            @ 14,47 prompt " P A R A M E T R A G E"
+            @ 16,47 prompt "MISE A JOUR MEDICAMENT"
+            @ 18,47 prompt "MISE A JOUR COSMETIQUE"
+            @ 20,47 prompt "MISE A JOUR PREPARAT. "
+            CASE H=5
+            do affg with 5,53,15
+            @ 6,54 prompt " CONSULTATION FACTURE  "
+            @ 8,54 prompt " CONSULTATION ARRETES "
+            @ 10,54 prompt "  STOCKS MEDICAMENTS  "
+            @ 12,54 prompt " STOCKS ACCESS./COSM. "
+            @ 14,54 prompt "CONS.ACHAT CLASS.PHAR."
+            @ 16,54 prompt "RAPPROCHEMENT BANCAIRE"
+            @ 18,54 prompt "CLOTURE EXERCICE      "

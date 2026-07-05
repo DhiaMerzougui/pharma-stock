@@ -1,0 +1,101 @@
+
+                                                                      23/06/2000
+                                                                      08:52:46
+                    LISTE DES ACHATS CLASSE: PSYCHIATRIE
+               A PARTIR DU :01/01/2000
+                                                                        PAGE: 1
+
+
+ .-----------------------------.-------------------.------.----------------------.
+ ³     DCI                     |   FOURNISSEUR     |QUANT.|REFERENCE ACHAT       ³
+ ³-----------------------------+-------------------+------+----------------------³
+ |AMITRIPTYLINE                |STOCK OUVERTURE    |    3 | x01 Du01/07/2001     |
+ |AMITRIPTYLINE                |STOCK OUVERTURE    |    5 | x01 Du01/04/2001     |
+ |AMITRIPTYLINE                |BEAUX ARTS PHARM   |   20 | 202107 Du01/05/2002  |
+ |AMITRIPTYLINE                |STOCK OUVERTURE    |    6 | x01 Du01/07/2000     |
+ |AMITRIPTYLINE                |SOBA PHARM         |   10 | 00/00939 Du01/09/2000|
+ ³                             |                   |      |                    ³
+ |BROMOGALACTOGLUCONATE DE CALC|STOCK OUVERTURE    |    5 | x01 Du01/03/2002     |
+ |BROMOGALACTOGLUCONATE DE CALC|ZED PHARM          |   10 | 3989 Du01/03/2002    |
+ |CARBAMAZEPINE                |STOCK OUVERTURE    |    1 | x01 Du01/11/2003     |
+ |CARBAMAZEPINE                |BEAUX ARTS PHARM   |   20 | 202458 Du01/02/2004  |
+ |CARBAMAZEPINE                |STOCK OUVERTURE    |    1 | x01 Du01/02/2004     |
+ ³                             |                   |      |                    ³
+ |CARBAMAZEPINE                |STOCK OUVERTURE    |    9 | x01 Du01/03/2004     |
+ |CHLORPROMAZINE               |STOCK OUVERTURE    |    8 | x01 Du01/07/2004     |
+ |CHLORPROMAZINE               |STOCK OUVERTURE    |    5 | x01 Du01/06/2003     |
+ |CLOMIPRAMINE CHLORH          |STOCK OUVERTURE    |   21 | x01 Du01/03/2004     |
+ |CLOMIPRAMINE CHLORH          |STOCK OUVERTURE    |    4 | x01 Du01/03/2004     |
+ ³                             |                   |      |                    ³
+ |CLOMIPRAMINE CHLORH          |STOCK OUVERTURE    |   17 | x01 Du01/01/2001     |
+ |CLOMIPRAMINE CHLORH          |STOCK OUVERTURE    |   32 | x01 Du01/05/2004     |
+ |CLORAZEPATE DIPOTASSIQUE     |STOCK OUVERTURE    |   37 | x01 Du01/04/2002     |
+ |CLORAZEPATE DIPOTASSIQUE     |STOCK OUVERTURE    |   20 | x01 Du01/06/2002     |
+ |CLORAZEPATE DIPOTASSIQUE     |BEAUX ARTS PHARM   |   30 | 202107 Du01/06/2002  |
+ ³                             |                   |      |                    ³
+ |DIAZEPAM                     |ZED PHARM          |   20 | 2999 Du01/11/2002    |
+ |DIAZEPAM                     |STOCK OUVERTURE    |    1 | x01 Du01/10/2003     |
+ |DIAZEPAM                     |STOCK OUVERTURE    |    8 | x01 Du01/12/2001     |
+ |FLUOXETINE CHLORH            |STOCK OUVERTURE    |    5 | x01 Du01/11/2001     |
+ |FLUOXETINE CHLORH            |STOCK OUVERTURE    |    2 | x01 Du01/01/2001     |
+ ³                             |                   |      |                    ³
+ |HALOPERIDOL                  |BELLA  PHARM       |   30 | 20000437 Du01/10/2002|
+ |HALOPERIDOL                  |STOCK OUVERTURE    |   16 | x01 Du01/07/2002     |
+ |HYDROXYZINE DICHLORH         |STOCK OUVERTURE    |    8 | x01 Du01/06/2004     |
+ |HYDROXYZINE DICHLORH         |BEAUX ARTS PHARM   |   10 | 202458 Du01/09/2004  |
+ |HYDROXYZINE DICHLORH         |STOCK OUVERTURE    |   16 | x01 Du01/04/2004     |
+ ³                             |                   |      |                    ³
+ |LEVOMEPROMAZINE              |STOCK OUVERTURE    |   11 | x01 Du01/06/2003     |
+ |LEVOMEPROMAZINE              |STOCK OUVERTURE    |   19 | x01 Du01/10/2002     |
+ |LORAZEPAM                    |STOCK OUVERTURE    |   29 | x01 Du01/09/2001     |
+ |LORAZEPAM                    |STOCK OUVERTURE    |   36 | x01 Du01/09/2001     |
+ |LORAZEPAM                    |STOCK OUVERTURE    |   11 | x01 Du01/08/2003     |
+ ³                             |                   |      |                    ³
+ '-----------------------------'-------------------'------'---------------------'
+                                                                      23/06/2000
+                                                                      08:52:46
+                    LISTE DES ACHATS CLASSE: PSYCHIATRIE
+               A PARTIR DU :01/01/2000
+                                                                        PAGE: 2
+
+
+ .-----------------------------.-------------------.------.----------------------.
+ ³     DCI                     |   FOURNISSEUR     |QUANT.|REFERENCE ACHAT       ³
+ ³-----------------------------+-------------------+------+----------------------³
+ |LORAZEPAM                    |STOCK OUVERTURE    |   12 | x01 Du01/11/2000     |
+ |MAPROTILINE                  |STOCK OUVERTURE    |    8 | x01 Du01/11/2001     |
+ |MAPROTILINE                  |STOCK OUVERTURE    |   10 | x01 Du01/10/2003     |
+ |MAPROTILINE                  |STOCK OUVERTURE    |    1 | x01 Du01/10/2003     |
+ |MEPROBAMATE                  |STOCK OUVERTURE    |    8 | x01 Du01/07/2004     |
+ ³                             |                   |      |                    ³
+ |MEPROBAMATE                  |STOCK OUVERTURE    |    1 | x01 Du01/11/2003     |
+ |MIANSERINE CHLORH            |STOCK OUVERTURE    |   18 | x01 Du01/07/2001     |
+ |MIANSERINE CHLORH            |STOCK OUVERTURE    |   28 | x01 Du01/06/2001     |
+ |PHENOBARBITAL                |STOCK OUVERTURE    |    3 | x01 Du01/10/2002     |
+ |PHENOBARBITAL                |BEAUX ARTS PHARM   |   10 | 202107 Du01/11/2002  |
+ ³                             |                   |      |                    ³
+ |PHENOBARBITAL                |STOCK OUVERTURE    |    9 | x01 Du01/10/2002     |
+ |PRAZEPAM                     |STOCK OUVERTURE    |   31 | x01 Du01/09/2002     |
+ |PRAZEPAM                     |STOCK OUVERTURE    |   15 | x01 Du01/07/2002     |
+ |PRAZEPAM                     |STOCK OUVERTURE    |   20 | x01 Du01/07/2002     |
+ |SULPIRIDE                    |STOCK OUVERTURE    |   25 | x01 Du01/09/2004     |
+ ³                             |                   |      |                    ³
+ |SULPIRIDE                    |STOCK OUVERTURE    |    4 | x01 Du01/03/2002     |
+ |SULPIRIDE                    |STOCK OUVERTURE    |    2 | x01 Du01/05/2004     |
+ |SULPIRIDE                    |BELLA  PHARM       |   10 | 20000437 Du01/05/2004|
+ |SULPIRIDE                    |SOBA PHARM         |   20 | 00/00939 Du01/05/2004|
+ |SULPIRIDE                    |STOCK OUVERTURE    |    9 | x01 Du01/11/2003     |
+ ³                             |                   |      |                    ³
+ |TETRAZEPAM                   |STOCK OUVERTURE    |    6 | x01 Du01/03/2002     |
+ |THIORIDAZINE                 |STOCK OUVERTURE    |   10 | x01 Du01/08/2001     |
+ |THIORIDAZINE                 |STOCK OUVERTURE    |    8 | x01 Du01/04/2001     |
+ |THIORIDAZINE CHLORH          |STOCK OUVERTURE    |   20 | x01 Du01/05/2001     |
+ |THIORIDAZINE CHLORH          |BEAUX ARTS PHARM   |   20 | 202107 Du01/05/2001  |
+ ³                             |                   |      |                    ³
+ |THIORIDAZINE CHLORH          |STOCK OUVERTURE    |   11 | x01 Du01/04/2001     |
+ |THIORIDAZINE CHLORH          |STOCK OUVERTURE    |    5 | x01 Du01/06/2001     |
+ |TRIMIPRAMINE                 |STOCK OUVERTURE    |   28 | x01 Du01/05/2003     |
+ |TRIMIPRAMINE                 |STOCK OUVERTURE    |   17 | x01 Du01/12/2001     |
+ |TRIMIPRAMINE                 |STOCK OUVERTURE    |   21 | x01 Du01/07/2001     |
+ ³                             |                   |      |                    ³
+ '-----------------------------'-------------------'------'---------------------'

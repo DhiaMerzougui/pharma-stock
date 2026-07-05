@@ -1,0 +1,7 @@
+fi st
+lib ct,clipper,extend
+overlay code,$constants
+beginarea
+  section into prg1 file prg1
+  section into prg2 file prg2
+ endarea

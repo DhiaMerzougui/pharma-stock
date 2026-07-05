@@ -1,0 +1,131 @@
+  
+                                                                      30/07/2001
+                                                                      13:24:18
+                         LISTE DES MEDICAMENTS MANQUANTS                PAGE: 1
+
+.-----------------------------.--------.-----------------------------.--------.
+|      SPECIALITE             | QUANT. |     SPECIALITE              | QUANT. |
+|-----------------------------+--------+-----------------------------+--------|
+|                             |        |                             |        | ACUITEL Comp 20 MLg                    ALGESAL SURACTIVE Pde 10 %    
+|                             |        |                             |        | ALPHYLASE Sp 2000 UI                   AMBOLAR Sp 0,3 Gr             
+|                             |        |                             |        | AMITRIPTYLINE Gtt 4 %                  AMOKSIKLAV Susp 250 MLg       
+|                             |        |                             |        | AMOXAL Glle 500 MLg                    AMOXI-GOBENS Susp 250 %       
+|                             |        |                             |        | AMOXICILLINE SOLVAY Inj 1 Gr           AMOXYDAR Susp 125 MLg         
+|                             |        |                             |        | AMPICILLINE Inj 1 Gr                   ANDRIOL Glle 40 MLg           
+|                             |        |                             |        | ANTIBIO-SYNALAR CROVIS Gtt 0,          ANTIBIOPEN Glle 500 MLg       
+|                             |        |                             |        | ANUSOL Supp                            ATARAX Comp 25 MLg            
+|                             |        |                             |        | ATARAX Sp 10 MLg                       ATHYMIL Comp 10 MLg           
+|                             |        |                             |        | AUGMENTIN Susp 322,6 MLg               AZANTAC Comp 150 MLg          
+|                             |        |                             |        |
+|                             |        |                             |        | BECONASE A‚ro 50 Ml                    BENCLAMID Comp 5 MLg          
+|                             |        |                             |        | BETADINE Sol. 4 %                      BETAMETHASONE Gtt 0,05 %      
+|                             |        |                             |        | BIOTGRUME A/B 0,35 gr                  BRISTOPEN Susp 250 MLg        
+|                             |        |                             |        | BRONCHOCALM Sp 0,2 %          
+|                             |        |                             |        | CANDEREL Pdre                          CAPTOPRIL Comp 25 MLg         
+|                             |        |                             |        | CARBOPHOS Comp 0.4 Gr                  CATAPRESSAN Comp 0.15 MLg     
+|                             |        |                             |        | CEBEMYXINE coly 340000 UI              CEBENICOL PDE Pde 10 mg       
+|                             |        |                             |        | CEFACET Comp 500 MLg                   CELEBREX Glle 200 MLg         
+|                             |        |                             |        | CELESTENE Comp 0,5 MLg                 CETRYN Comp 10 MLg            
+|                             |        |                             |        | CHLORYDRATE DE THIAMINE Inj 1          CIBETAINE A/B 2 Gr            
+|                             |        |                             |        | CIPLIN Susp 200 MLg                    CITRATE DE BETAINE A/B 2 Gr   
+|                             |        |                             |        | CLAMOXYL Glle 500 MLg                  CLARITYNE Sp 100 MLg          
+|                             |        |                             |        | CLOFENAL Supp 25 MLg                   CLOMYCINE PdOph 1 %           
+|                             |        |                             |        | CO-TRIMOXAZOL Comp 400 MLg             COLICORT ORL Sol.             
+|                             |        |                             |        | CORIFUGE Sol.                          COROTREND Comp 10 MLg         
+|                             |        |                             |        | CORRECTOL Collyt 0,1 Gr                CORTROSYN DEPOT Inj 1 MLg     
+|                             |        |                             |        | CORVASAL Comp 2 MLg                    CORVASAL Comp 4 MLg           
+|                             |        |                             |        | CUSICROM Collyt 2 %                    CUTACNYL Gel 10 %             
+|                             |        |                             |        | CYPROHETADINE Sp 2 MLg        
+|                             |        |                             |        | DAD MOUTH WASH Sol. 100 MLg            DAFALGAN Comp 500 MLg         
+|                             |        |                             |        | DENORAL ENFANTS Sp 40 MLg              DERMACIDE alp 10 MLg          
+|                             |        |                             |        | DIAMICRON Comp 80 MLg                  DIAZEM Comp 60 MLg            
+|                             |        |                             |        | DICETEL Comp 50 MLg                    DICLOGESIC Comp 25 MLg        
+|                             |        |                             |        | DIFRAREL E Drg‚ 0.5 Gr                 DITROPAN Comp 5 MLg           
+|                             |        |                             |        | DIUSEMIDE Inj 20 MLg                   DOLIPRANE Sht 125 MLg         
+|                             |        |                             |        | DOLOROL So/b 3 %              
+|                             |        |                             |        | ELUDRIL BAINS DE BOUCHE Sol.           ERCEFURYL Sp 4 %              
+|                             |        |                             |        | ERGOTYL Gtt 0,25 MLg                   ERY Comp 500 MLg              
+|                             |        |                             |        | ERYCOCCI Pdre 1000 MLg                 ERYCOCCI Pdre 500 MLg         
+|                             |        |                             |        | EUPHON Sp 10 MLg              
+|                             |        |                             |        | FERRACUR Sp 0,68 Gr%                   FISONAIR Comp                 
+|                             |        |                             |        | FLUVERMAL Susp 20 MLg                  FORTRANS sht 64000 Gr         
+|                             |        |                             |        | FULCINE Comp 500 MLg          
+|                             |        |                             |        | GELEE ROYALE FRAICHE A/B               GELOX sht 2,5 Gr              
+|                             |        |                             |        | GELUCYSTINE Glle 500 MLg               GENTALEK Inj 40 MLg           
+|                             |        |                             |        | GENTAMICINE COLIRCUSI Collyt           GLIBENCLAMIDE Comp 5 MLg      
+|                             |        |                             |        | GLUCOSTIX Bdlte                        GROFENAC Comp 50 MLg          
+|                             |        |                             |        | GROPRIM Comp 400 MLg          
+|                             |        |                             |        | HCG 1500 Inj 1500 MUI                  HELIMINTOX Sp 5 Gr            
+|                             |        |                             |        | HEMI-DAONIL Comp 2.5 MLg               HISTAVERIN Sp 200 MLg         
+|                             |        |                             |        | HYDROSOL B.O.N.POLYVITAMI Gtt 
+|                             |        |                             |        | IDO-MULTI Sp 1500 UI                   INFLA-BAN Gel 1 %             
+|                             |        |                             |        | INTAL A‚ro 5 MLg                       ISOCARD Comp 10 MLg           
+|                             |        |                             |        | ISOMEDINE Sol. 0,1 %          
+|                             |        |                             |        | KETOCONAZOL Comp 200 MLg               KUTERID Comp 0,5 %            
+|                             |        |                             |        |
+|                             |        |                             |        | LASILIX Comp 40 MLg                    LENITRAL Glle 2,5 MLg         
+|                             |        |                             |        | LOCABIOTAL coll 1,18 Gr                LOCAGEL Gel 1 %               
+|                             |        |                             |        | LORANS Comp 1 MLg                      LYSANXIA Gtt 1,5 Gr           
+|                             |        |                             |        |
+|                             |        |                             |        | MAALUS Susp 3,49 Gr                    MAG + Sp 15 Gr                
+|                             |        |                             |        | MARVELON Comp 0,15 MLg                 MAXIDROL CROVIS Collyt 0,1 Gr 
+|                             |        |                             |        | MAXIDROL Pde 3,5 Gr                    MEGADYN Drg‚ 10000 UI         
+|                             |        |                             |        | MERCILON Comp 0,15 MLg                 MEREPRINE Sp 125 MLg          
+|                             |        |                             |        | METHYLPREDNISOLONE Inj 20 MLg          METROZOLE Comp 250 MLg        
+|                             |        |                             |        | MIDRISOL 0.5% Collyt 75 MLg            MINIDRIL Comp 0,15 MLg        
+|                             |        |                             |        | MULTIVITAMINES ADDITIVA Comp           MYCOHEAL CrŠm 2 %             
+|                             |        |                             |        |
+|                             |        |                             |        | NAFTILUX Comp 200 MLg                  NEO-CODION NOURRISON Sp 1482  
+|                             |        |                             |        | NIDAZOL Comp 250 MLg                   NIFECARD Comp 20 MLg          
+|                             |        |                             |        | NIFLURIL Supp 400 MLg                  NOLVADEX Comp 10 MLg          
+|                             |        |                             |        | NORGALAX Supp 120 MLg                  NORMALAC So/b 10 Gr           
+|                             |        |                             |        | NOVITAL Comp 250 MLg          
+|                             |        |                             |        | OKSIN Inj 0,5 Gr                       OPHTAGRAM PDE Pde 500 MLg     
+|                             |        |                             |        | OPTICRON Collyt 2 %                    OROKEN Susp 40 MLg            
+|                             |        |                             |        | OSPAMOX Susp 125 MLg                   OSPEXIN Susp 125 MLg          
+|                             |        |                             |        | OXAL Inj 1 Gr                          OXYPLASTINE Pde 46 %          
+|                             |        |                             |        |
+|                             |        |                             |        | P.N.D. Collyt 0,1 Gr                   PAN-AMPICILLINE Glle 500 MLg  
+|                             |        |                             |        | PAN-AMPICILLINE Susp 250 MLg           PANAMOR Inj 75 MLg            
+|                             |        |                             |        | PANFUREX Sp 4 Gr                       PARACETAMOL Comp 500 MLg      
+|                             |        |                             |        | PARALGAN Supp 170 MLg                  PENIVAL Comp 1 MUI            
+|                             |        |                             |        | PENTOXYVERINE Sp 6,75 MLg              PERIDYS Sp 100 MLg            
+|                             |        |                             |        | PIROXAL Supp 20 MLg                    POLARAMINE Inj 5 MLg          
+|                             |        |                             |        | POLYSILANE NOURISSON Pdre 10           PREDNOL Comp 4 MLg            
+|                             |        |                             |        | PRIMOTREN Sp 200 MLg                   PRIMPERAN Sp 100 MLg          
+|                             |        |                             |        | PROCTOLON Supp 120 MLg                 PROGESTOGEL Gel 1 %           
+|                             |        |                             |        | PROGYNOVA Comp 2 MLg                   PROPANOLOL Comp 40 MLg        
+|                             |        |                             |        | PROTOZOL Sp 4 %                        PROXIDOL Comp 275 MLg         
+|                             |        |                             |        | PULMICORT A‚ro                         PULMOFLUIDE ENFANTS Sp 19,7 M 
+|                             |        |                             |        | PULMOSERUM BAILY Sp 150 MLg   
+|                             |        |                             |        | QUESTRAN Pdre 4 Gr            
+|                             |        |                             |        | RANITIDINE SYRIE Comp 150 MLg          RENITEC Comp 20 MLg           
+|                             |        |                             |        | RETARPEN Inj 1,2 MUI                   RIBOMUNYL A‚ro 70 %           
+|                             |        |                             |        | RIBOMUNYL Inj 70 %                     RISORDAN Comp 20 MLg          
+|                             |        |                             |        | ROVAMYCINE Sp 0,37 MUI                 RUMARET Sp 0,02 Gr            
+|                             |        |                             |        |
+|                             |        |                             |        | SALAZOPYRIN Comp 500 MLg               SARGENOR A/B 1 Gr             
+|                             |        |                             |        | SECTRAL Comp 400 MLg                   SILOMAT Gtt 6 Gr              
+|                             |        |                             |        | SILOMAT Sp 0,4 Gr                      SINEMET Comp 100 MLg          
+|                             |        |                             |        | SOFRAMYCINE Gtt 1,25 Gr                SPATALIN Comp 100 mg          
+|                             |        |                             |        | STEDIRIL Comp 50 MLg                   SULFAGUANIDINE Comp 500 MLg   
+|                             |        |                             |        |
+|                             |        |                             |        | TADENAN Caps 50 MLg                    TALIN Sp 5 MLg                
+|                             |        |                             |        | TENOLOL Comp 100 MLg                   TILDIEM Comp 60 MLg           
+|                             |        |                             |        | TIMOLOL Collyt 0,5 %                   TIMONAL Supp 152 MLg          
+|                             |        |                             |        | TIMOPTOL Collyt 0,25 %                 TONIC ROYAL A/B               
+|                             |        |                             |        | TRANSACALM Comp 100 MLg                TRIFED PLUS Comp 2,5 MLg      
+|                             |        |                             |        | TRONOTHANE Pde   %                     TRUSOPT Collyt 2 %            
+|                             |        |                             |        |
+|                             |        |                             |        | UPFEN Comp 200 MLg            
+|                             |        |                             |        | VASTAREL Comp 20 MLg                   VENTOLINE Comp 2 MLg          
+|                             |        |                             |        | VERMOX Susp 20 MLg                     VICALCIC FORT sht 50000 UI    
+|                             |        |                             |        | VISCERALGINE FORTE Inj 10 MUI          VISCERALGINE SIMPLE Inj 5 MUI 
+|                             |        |                             |        | VITAMINE B-1 Inj 100 MLg               VITAMINE B-6 Inj 250 MLg      
+|                             |        |                             |        | VITAMINE K Gtt 20 MLg                  VOLTARENE Supp 100 MLg        
+|                             |        |                             |        |
+|                             |        |                             |        | XENID Supp 100 MLg                     XENID Supp 25 MLg             
+|                             |        |                             |        |
+|                             |        |                             |        | ZAMOCILLINE Glle 500 MLg               ZECUF Sp 6 MLg                
+|                             |        |                             |        | ZEPILEN Inj 1 Gr                       ZZZZZL Susp 8,07 %            
+|                             |        |                             |        | ZZZZZZZZZZZ Comp              '-----------------------------'--------'-----------------------------'--------'

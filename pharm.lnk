@@ -1,0 +1,10 @@
+fi pharm
+lib ct,clipper,extend
+overlay code,$constants
+beginarea
+  section into glob5 file glob5
+  section into glob1 file glob1
+  section into glob2 file glob2
+  section into glob3 file glob3
+  section into glob4 file glob4
+ endarea

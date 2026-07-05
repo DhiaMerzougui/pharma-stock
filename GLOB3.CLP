@@ -1,0 +1,16 @@
+dep_vnt
+dep_cos
+dep_mrg
+valor
+vfrs
+majtab
+tiers
+etat_stk
+etcos
+saisie
+saisie2
+cons_th
+init_inv
+rap_aut
+cs_acht
+cs_vnt

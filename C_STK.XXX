@@ -1,0 +1,421 @@
+set date french
+set escape on
+set century on
+set confirm on
+set safety off
+set cursor on
+close data
+select 1
+lm=0
+use ph1 index ph1_c,ph1_n
+public cdc,c_cla
+copy stru to wr_ph1
+select 8
+use wr_ph1
+index on code to wr_ph1
+select 2
+use vente
+go top
+do while .not. eof()
+   if nature='1'
+   cc=code
+   select 8
+   seek cc
+   if eof()
+      append blank
+      replace code with cc
+      set relation to cc into ph1
+      replace nom_comm with ph1->nom_comm
+      replace stock_reel with ph1->stock_reel
+      replace classe with ph1->classe
+   endif
+   select 2
+   endif
+   skip
+enddo
+
+close data
+select 8
+use wr_ph1
+go top
+select 9
+use therap index therap
+copy stru to wr_th
+select 2
+use wr_th
+index on cod0 to wr_th
+select 8
+go top
+do while .not. eof()
+   if stock_reel>0
+      cd=classe
+      nm=nom_comm
+      select 2
+      seek cd
+      if eof()
+         set relation to cd into therap
+         append blank
+         replace cod0 with cd
+         replace nom1 with therap->nom1
+         replace nom with therap->nom
+         cd=substr(cod0,1,8)+'00'
+         set relation to cd into therap
+         append blank
+         replace cod0 with cd
+         replace nom1 with therap->nom1
+         replace nom with therap->nom
+         cd=substr(cod0,1,6)+'0000'
+         set relation to cd into therap
+         append blank
+         replace cod0 with cd
+         replace nom1 with therap->nom1
+         replace nom with therap->nom
+         cd=substr(cod0,1,4)+'000000'
+         set relation to cd into therap
+         append blank
+         replace cod0 with cd
+         replace nom1 with therap->nom1
+         replace nom with therap->nom
+         cd=substr(cod0,1,2)+'00000000'
+         set relation to cd into therap
+         append blank
+         replace cod0 with cd
+         replace nom1 with therap->nom1
+         replace nom with therap->nom
+      endif
+      select 8
+   endif
+   skip
+enddo
+select 2
+use wr_th
+delete for nom=space(53)
+index on cod0 to wr_th
+go top
+do while .not. eof()
+   cd=cod0
+   skip
+   do while cod0=cd  .and. .not. eof()
+      delete
+      skip
+   enddo
+enddo
+pack
+index on cod0 to wr_th
+index on nom1 to wr_cth
+close data
+****************************************
+couleur2='w+/b,r/b+,g+/b,gr+/b'
+setcolor(couleur2)
+keyboard chr(32)
+las=0
+clear
+public qtacht
+@ 3,0 to 24,32
+@ 18,34 to 18,78
+*@ 22,0 say 'Ã'
+@ 03,33  TO 24,79
+@ 05,34  TO 05,78
+@ 0,19 SAY " CONSULTAION VENTE MEDICAMENT "
+select 7
+use ph2 index ph2_trans,ph2_cd
+set order to 1
+select 5
+use ph3
+index on code to ph3
+select 4
+use ph3_f
+index on trans_ph2 to ph3_ff
+select 2
+use VENTE
+index on code to VT_cd
+select 12
+use ph5
+index on code to ph5
+select 1
+use wr_ph1
+index on nom_comm to wph1_n
+index on code to wph1_c
+use wr_ph1 index wph1_c,wph1_n
+set order to 2
+go top
+public tab[2],cab[3]
+public dab[3],cap[2]
+public tt[2],cc[2]
+tab[1]='NOM_COMM'
+keyboard chr(32)
+var=''
+car=''
+nb=0
+ns=0
+test=0
+do while .t.
+   select 1
+   niv=1
+   set order to 2
+   setcolor(couleur2)
+   ecr=savescreen(3,34,19,78)
+   save screen to ecrsais
+   go top
+   tab[1]='NOM_COMM'
+   dbedit(2,1,22,31,tab,'q17',0,0,0,'³')
+   if lastkey()=27  &&.or. lastkey()=13
+      if lastkey()=13
+         cdc=code
+      else
+         cdc=0
+      endif
+      close data
+      return
+   endif
+enddo
+**********
+function q17
+parameters ch,lc
+@ 3,34 say 'STOCK REEL :'+ltrim(str(stock_reel,10,0))+' '+ltrim(nom_comm)
+@ 6,35 clear to 17,78
+do case
+   case lastkey()=9
+   do thp
+   select 1
+   *******************
+   if lastkey()=9
+      keyboard chr(19)
+   else
+     select 1
+     lm=len(c_cla)
+      set filter to substr(classe,1,lm)=trim(c_cla)
+     keyboard chr(32)
+   endif
+   go top
+   return 2
+   case  lastkey()=27
+   return 0
+   CASE (lastkey()>64 .and. lastkey()<91)  .or. lastkey()=45 .or. (lastkey()>96 .and. lastkey()<123)
+   var1=var
+   var=var+ltrim(UPPER(chr(lastkey())))
+   seek Var
+   if eof()
+      seek Var1
+      tone(300,3)
+      tone(300,3)
+      var=''
+   endif
+   keyboard(chr(32))
+   return 2
+   case lastkey()=4  .or. lastkey()=13
+   set cursor on
+   store date() to d_deb,d_fin
+   @ 2,40 say 'Du:' get d_deb
+   @ 2,55 say 'Au:' get d_fin
+   read
+   cdc=code
+   select 2
+   seek cdc
+   select 3
+   use wrph2
+   zap
+   select 2
+   qtt=0
+   fic=1
+   do while cdc=code .and. .not. eof()
+     if nature='1'
+     if  ctod(date)>=d_deb .and. ctod(date)<=d_fin
+       rc=recno()
+      et=substr(etat,1,1)
+      select 3
+      append blank
+      replace dci with vente->trans
+      replace code with vente->code
+      replace lot with vente->lot
+      replace date_per with vente->date
+      replace prix_achat with vente->prix
+      if et='R'
+        replace QUANT_stoc with (vente->quantite)*-1
+        qtt=qtt-vente->quantite
+      else
+        replace QUANT_stoc with (vente->quantite)
+        qtt=qtt+vente->quantite
+      endif
+      replace num_trans with vente->num_trans
+      set relation to num_trans into ph2
+      replace fourniss with ph2->fourniss
+      select 2
+      endif
+    endif
+      skip
+      if eof() .and. fic=1
+         select 12
+         go top
+         fic=2
+      endif
+   enddo
+   qtacht=0
+   select 7
+   set order to 2
+   seek cdc
+   do while .not. eof() .and. code=cdc
+     set relation to num_trans into ph3_f
+     if  ctod(ph3_f->date)>=d_deb .and. ctod(ph3_f->date)<=d_fin
+         qtacht=qtacht+quantite
+     endif
+     skip
+   enddo
+   set order to 2
+   select 3
+   public tb[6] ,tc[6],td[6]
+   tb[1] ="DATE_PER"
+   tb[2] ="QUANT_STOC"
+   tb[3] ="PRIX_achat"
+   tb[4] ="LOT"
+   tb[5] ="dci"
+   tb[6] ="DATE_PER"
+   tc[5] ="TRANS"
+   tc[1] ="DATE"
+   tc[2] ="QUANTITE"
+   tc[3] ="VENTE"
+sep='ÂÄÄÄÄÄÄÄÄ'
+   go top
+td[1]='!!!!!!!!!!'
+td[2]= '9999'
+td[3]= '99999.99'
+td[4]='!!!!!!!!!!'
+td[6]='!!!!!!!!!!'
+td[5]='9999'
+   dbedit(4,35,15,78,tb,'qh18',td,tc,sep,'³')
+   select 1
+   set order to 2
+   keyboard chr(32)
+   return 2
+endcase
+function qh18
+parameters ch,lc
+l1=row()
+cc=col()
+
+@ 19,34 clear to 24,78
+set relation to num_trans into ph2
+frns=ph2->fourniss
+@ 19,34 say 'QUANT.VENDU:'+space(8)
+@ 19,55 say 'QUANT.ACHETEE:'+space(8)
+@ 19,47 say ltrim(str(qtt,8,0))
+@ 19,70 say ltrim(str(qtacht,8,0))
+set relation to fourniss into ph3
+@ 20,34 say 'FOURNISSEUR:'+substr(ph3->raison,1,25)
+set relation to num_trans into ph3_f
+@ 21,34 say 'FACTURE:'+(ph3_f->NFACT)
+@ 21,54 say 'DU:'+ph3_f->date
+set relation to
+@ 22,34 say 'P.P.A:'+space(10)
+@ 22,41 say prix_achat  pict '999 999.99'
+set cursor on
+l2=lc
+do case
+   case  lastkey()=27 &&.or. lastkey()=19
+           return 0
+   otherwise
+   return 1
+endcase
+
+
+
+procedure  thp
+save screen to mc18
+public dci[2],dc[2]
+dci[1]="CRYPt(NOM,'OUSSAMA')"
+dc[1]='CLASSES PHARMACOTHERAPEUTIQUES'
+keyboard chr(32)
+setcolor(couleur2)
+car=''
+select 10
+use wr_th
+
+use wr_th index wr_th,wr_cth
+go top
+do while .t.
+   * @ 3,40 say 'Recherche Nom:'
+   keyboard(chr(19))
+   setcolor(couleur5)
+   niv=1
+   dbedit(4,1,23,31,dci,'c9thp',0,dc,0,'³')
+   if lastkey()=9
+      select 1
+      restore screen from mc18
+      return
+   elseif lastkey()=4
+      *clear
+      exit
+   elseif lastkey()=13
+      keyboard chr(32)
+      exit
+   endif
+enddo
+
+select 1
+use wr_ph1 index wph1_c,wph1_n
+set order to 2
+do vtil
+
+
+*set filter to stock_reel>0
+keyboard ''
+*estore screen from mc18
+return
+function c9thp (MAT2,famm,class, name3 ,mess4)
+*parameters ch,lc
+set cursor on
+ls=0
+l1=row()
+c1=col()
+@ 1,49 say space(14)
+@ 1,49 say substr(car,1,14)
+set order to 2
+DO CASE
+   CASE lastkey()=9
+   return 0
+   CASE lastkey()=43
+   car=''
+   return 1
+   CASE lastkey()=13
+   c_cla=cod0
+   return 0
+   CASE lastkey()=8
+   lng=len(trim(car))
+   car=substr(car,1,lng-1)
+   @ 1,49 say space(14)
+   @ 1,49 say substr(car,1,14)
+   seek car
+   keyboard chr(19)
+   set order to 1
+   return 2
+   CASE (lastkey()>64 .and. lastkey()<91)  .or. lastkey()=45 .or. (lastkey()>96 .and. lastkey()<123) .or. lastkey()=32
+   car1=car
+   car=car+if(lastkey()=32,' ',ltrim(UPPER(chr(lastkey()))))
+   seek car
+   if eof()
+      tone(300,3)
+      tone(300,3)
+      car=car1
+   endif
+   keyboard ''
+   set order to 1
+   return 0
+   otherwise
+   set order to 1
+   return 1
+endcase
+
+procedure vtil
+if substr(c_cla,9,2)='00'
+   c_cla=substr(c_cla,1,8)
+endif
+if substr(c_cla,7,2)='00'
+   c_cla=substr(c_cla,1,6)
+endif
+if substr(c_cla,5,2)='00'
+   c_cla=substr(c_cla,1,4)
+endif
+if substr(c_cla,3,2)='00'
+   c_cla=substr(c_cla,1,2)
+endif
+return

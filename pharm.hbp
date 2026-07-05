@@ -1,0 +1,66 @@
+# Output executable name
+-oPHARM.EXE
+
+# Compiler flags: Clipper compatibility, suppress harmless warnings
+-m
+-w1
+-q
+-gtwin
+
+# Link Harbour's built-in compatibility libraries (replaces CT.LIB, LLIBG, etc.)
+-lhbct
+-lhbxbp
+-lhbwin
+-lxhb
+-lhbnf
+-lgtwvg
+
+# C UCRT compatibility wrapper
+iob_compat.c
+compat.prg
+
+# Include all source files directly
+pharm.prg
+menu.prg
+clt_jrs.prg
+majfac.prg
+majp.prg
+mcos.prg
+cosm.prg
+cjrs.prg
+user.prg
+cech.prg
+cscos.prg
+cstk.prg
+ccre.prg
+c_stk.prg
+c_acht.prg
+mjrs.prg
+dep_vnt.prg
+dep_cos.prg
+dep_mrg.prg
+valor.prg
+vfrs.prg
+majtab.prg
+tiers.prg
+etat_stk.prg
+etcos.prg
+saisie.prg
+saisie2.prg
+cons_th.prg
+init_inv.prg
+rap_aut.prg
+cs_acht.prg
+cs_vnt.prg
+ajdci.prg
+prp_inv.prg
+invent.prg
+val_inv.prg
+prep.prg
+jrfr.prg
+cloture.prg
+param.prg
+cmd_cons.prg
+cns_aide.prg
+cl_dem.prg
+cvent.prg
